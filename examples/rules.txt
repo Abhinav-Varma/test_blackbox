@@ -1,0 +1,11 @@
+# TRANSFORM
+RULE address split length 50 parts 3
+RULE address pascal
+RULE pincode lookup details true
+
+# OUTPUT
+OUTPUT line1 = address.part1
+OUTPUT line2 = address.part2
+OUTPUT state = pincode.state
+OUTPUT district = pincode.district
+OUTPUT postal = pincode.code
